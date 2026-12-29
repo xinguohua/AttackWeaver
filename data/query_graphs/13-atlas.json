@@ -1,0 +1,16 @@
+{
+  "scenario_id": "paper-013-atlas-office-exploit-spam",
+  "dataset": "atlas",
+  "report_ref": "ATLAS Table 2, S-3 (PA)",
+  "nodes": {
+    "attachment": "file",
+    "document-reader": "process"
+  },
+  "edges": [
+    [
+      "attachment",
+      "READ",
+      "document-reader"
+    ]
+  ]
+}

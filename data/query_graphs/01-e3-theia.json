@@ -1,0 +1,22 @@
+{
+  "scenario_id": "paper-001-e3-theia-firefox-backdoor-exploit",
+  "dataset": "e3-theia",
+  "report_ref": "E3 \u00a73.3.4",
+  "nodes": {
+    "executable": "file",
+    "firefox": "process",
+    "web": "socket"
+  },
+  "edges": [
+    [
+      "firefox",
+      "CONNECT",
+      "web"
+    ],
+    [
+      "firefox",
+      "WRITE",
+      "executable"
+    ]
+  ]
+}

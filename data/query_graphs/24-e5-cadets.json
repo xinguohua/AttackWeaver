@@ -1,0 +1,22 @@
+{
+  "scenario_id": "paper-024-e5-cadets-nginx-drakon-apt-1",
+  "dataset": "e5-cadets",
+  "report_ref": "E5 \u00a79.3",
+  "nodes": {
+    "nginx": "process",
+    "http-client": "socket",
+    "remote-service": "socket"
+  },
+  "edges": [
+    [
+      "nginx",
+      "CONNECT",
+      "remote-service"
+    ],
+    [
+      "http-client",
+      "ACCEPT",
+      "nginx"
+    ]
+  ]
+}

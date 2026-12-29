@@ -1,0 +1,60 @@
+{
+  "dataset": "e3-trace",
+  "scenario_id": "paper-005-e3-trace-browser-extension-dropper",
+  "query_graph_id": "45c82f0baa9e5a448472e9e8648c627aba9199b1c9d645d3b6a13f832ec4064e",
+  "seed": 2026,
+  "sampling": "Leiden communities and within-community BFS",
+  "limit": 1000,
+  "size": 20,
+  "annotation": {
+    "scenario_id": "paper-005-e3-trace-browser-extension-dropper",
+    "report_ref": "E3 \u00a73.15.2",
+    "node_ids": [
+      "59169A99-4C73-E5E0-1E25-DB232BA80F32",
+      "93E0C854-95A4-FE1B-245B-6E217A409764"
+    ],
+    "event_ids": [
+      "0320414A-E82F-97F0-9496-B4259661CFC6"
+    ],
+    "start": 1523637780000000000,
+    "end_exclusive": 1523638260000000000
+  },
+  "behavior": {
+    "nodes": {
+      "59169A99-4C73-E5E0-1E25-DB232BA80F32": "process",
+      "93E0C854-95A4-FE1B-245B-6E217A409764": "file"
+    },
+    "edges": [
+      [
+        "59169A99-4C73-E5E0-1E25-DB232BA80F32",
+        "WRITE",
+        "93E0C854-95A4-FE1B-245B-6E217A409764",
+        1523637968165000000,
+        "0320414A-E82F-97F0-9496-B4259661CFC6"
+      ]
+    ]
+  },
+  "splits": {
+    "report": {
+      "graphs": [
+        {
+          "path": "report-graphs-000.jsonl.gz",
+          "sha256": "fef9c829e418351aec0289e6bc93899e97d9cdb653dd6a9af637a2ca94a47ae7",
+          "rows": 1001
+        }
+      ],
+      "pairs": [
+        {
+          "path": "report-pairs-000.jsonl.gz",
+          "sha256": "41ed354e4d880730e3a3f7a79c38d56a3adfa75e1c249334610529d2eaba901b",
+          "rows": 1000
+        }
+      ],
+      "positive": 1,
+      "count": 1000
+    }
+  },
+  "sources": [
+    "label/trace315/malicious/ta1-trace-e3-official-1.bin.3.json"
+  ]
+}

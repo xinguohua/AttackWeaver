@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "attackweaver"
+version = "1.0.2"
+description = "Provenance-based threat hunting with graph matching and grounded path reasoning"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.9,<3.13"
+dependencies = [
+  "networkx>=3.2,<4",
+  "numpy>=1.24,<2",
+  "igraph>=0.11,<2",
+  "torch>=2.1,<3",
+]
+
+[project.optional-dependencies]
+optc = ["duckdb>=1.2,<3"]
+training = ["accelerate>=1,<2", "peft>=0.14,<1", "transformers>=4.48,<5"]
+test = ["pytest>=8,<9"]
+
+[project.scripts]
+attackweaver = "attackweaver.cli:main"
+
+[project.urls]
+Website = "https://sites.google.com/view/attackweaver/home"
+
+[tool.setuptools.packages.find]
+include = ["attackweaver*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

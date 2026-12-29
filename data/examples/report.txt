@@ -1,0 +1,2 @@
+The editor writes a note.
+Triple: process:editor WRITE file:note-1

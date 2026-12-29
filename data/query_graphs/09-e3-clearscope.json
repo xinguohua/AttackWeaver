@@ -1,0 +1,16 @@
+{
+  "scenario_id": "paper-009-e3-clearscope-firefox-exploit-injection",
+  "dataset": "e3-clearscope",
+  "report_ref": "E3 \u00a73.6",
+  "nodes": {
+    "firefox": "process",
+    "web": "socket"
+  },
+  "edges": [
+    [
+      "firefox",
+      "CONNECT",
+      "web"
+    ]
+  ]
+}

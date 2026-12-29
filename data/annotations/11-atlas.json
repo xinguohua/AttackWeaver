@@ -1,0 +1,14 @@
+{
+  "scenario_id": "paper-011-atlas-web-flash-exploit",
+  "report_ref": "ATLAS Table 2, S-1 (PL)",
+  "node_ids": [
+    "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0",
+    "p-1a8c07798af31c715857151203b6aad15572ec19fb4744d7ae166b527eba3d16"
+  ],
+  "event_ids": [
+    "S1-h1:32853",
+    "S1-h1:32913"
+  ],
+  "start": 1541376000000000000,
+  "end_exclusive": 1541462400000000000
+}

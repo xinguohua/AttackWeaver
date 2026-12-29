@@ -1,0 +1,15 @@
+{
+  "scenario_id": "paper-024-e5-cadets-nginx-drakon-apt-1",
+  "report_ref": "E5 \u00a79.3.3.4",
+  "node_ids": [
+    "B3BE35BB-7042-11E9-A28B-D4AE52C1DBD3",
+    "CED86807-77E2-11E9-A28B-D4AE52C1DBD3",
+    "CF231661-77E2-11E9-A28B-D4AE52C1DBD3"
+  ],
+  "event_ids": [
+    "35B29B11-A84E-4484-A083-0CD5F7D75D46:2",
+    "E85E23C5-F274-4C06-B537-1DCCF230B44A"
+  ],
+  "start": 1558015080000000000,
+  "end_exclusive": 1558015260000000000
+}

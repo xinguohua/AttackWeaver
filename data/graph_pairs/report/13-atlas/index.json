@@ -1,0 +1,59 @@
+{
+  "dataset": "atlas",
+  "scenario_id": "paper-013-atlas-office-exploit-spam",
+  "query_graph_id": "38fea8076cb4be33285e3902a85f83d973293fd4a9637f4e81189d839a89e239",
+  "seed": 2026,
+  "sampling": "Leiden communities and within-community BFS",
+  "limit": 1000,
+  "size": 20,
+  "annotation": {
+    "scenario_id": "paper-013-atlas-office-exploit-spam",
+    "report_ref": "ATLAS Table 2, S-3 (PA)",
+    "node_ids": [
+      "8b0475c90c1742922450af8b1fa117f7f1823317630e2096276b9f070baec0d7",
+      "p-b139a9bf44cc9dcb1c1fdfd06d485429e0a779b6e0196c7bb2856bb44c245872"
+    ],
+    "event_ids": [
+      "S3-h1:37201",
+      "S3-h1:37868",
+      "S3-h1:37871"
+    ],
+    "start": 1543622400000000000,
+    "end_exclusive": 1543708800000000000
+  },
+  "behavior": {
+    "nodes": {
+      "p-b139a9bf44cc9dcb1c1fdfd06d485429e0a779b6e0196c7bb2856bb44c245872": "process",
+      "8b0475c90c1742922450af8b1fa117f7f1823317630e2096276b9f070baec0d7": "file"
+    },
+    "edges": [
+      [
+        "8b0475c90c1742922450af8b1fa117f7f1823317630e2096276b9f070baec0d7",
+        "READ",
+        "p-b139a9bf44cc9dcb1c1fdfd06d485429e0a779b6e0196c7bb2856bb44c245872",
+        1543675571000000000,
+        "S3-h1:37871"
+      ]
+    ]
+  },
+  "splits": {
+    "report": {
+      "graphs": [
+        {
+          "path": "report-graphs-000.jsonl.gz",
+          "sha256": "d888464d0dbb8692163d3b5c25655352e11e462922dd4f896981da888d0fc50d",
+          "rows": 1001
+        }
+      ],
+      "pairs": [
+        {
+          "path": "report-pairs-000.jsonl.gz",
+          "sha256": "da2924068745a0b63e03d6cb56350cf612ba5bc3f2a545ab30dff5c1f4c12e4c",
+          "rows": 1000
+        }
+      ],
+      "positive": 2,
+      "count": 1000
+    }
+  }
+}

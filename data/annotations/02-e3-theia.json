@@ -1,0 +1,13 @@
+{
+  "scenario_id": "paper-002-e3-theia-browser-extension-dropper",
+  "report_ref": "E3 \u00a73.11.5.1",
+  "node_ids": [
+    "0100D00F-A60F-2400-0000-0000A43DD030",
+    "5336F2B8-0200-0000-0000-000000000020"
+  ],
+  "event_ids": [
+    "01FD23F0-FDBE-2415-1B13-640200000010"
+  ],
+  "start": 1523552400000000000,
+  "end_exclusive": 1523552700000000000
+}

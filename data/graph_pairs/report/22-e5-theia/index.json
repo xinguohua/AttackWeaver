@@ -1,0 +1,70 @@
+{
+  "dataset": "e5-theia",
+  "scenario_id": "paper-022-e5-theia-binfmt-elevate",
+  "query_graph_id": "e14f51c2743e121aacdfea1e5bf11703081d7b2eeda01cac090f672e84296ddd",
+  "seed": 2026,
+  "sampling": "Leiden communities and within-community BFS",
+  "limit": 1000,
+  "size": 20,
+  "annotation": {
+    "scenario_id": "paper-022-e5-theia-binfmt-elevate",
+    "report_ref": "E5 \u00a78.6.5 (14:54 EDT)",
+    "activity": "malicious",
+    "file_name": "/run/shm/lc",
+    "node_ids": [
+      "12000000-9652-CA02-0000-000000000000",
+      "6CCFB5A3-9CB2-5689-BA97-7776FBB241F0"
+    ],
+    "event_ids": [
+      "6D150A89-6387-5FF9-A4EC-15A69A6FFDB1",
+      "0DD99030-914C-5DB9-A156-24BA59C249AC"
+    ],
+    "start": 1557946260000000000,
+    "end_exclusive": 1557946500000000000
+  },
+  "behavior": {
+    "nodes": {
+      "6CCFB5A3-9CB2-5689-BA97-7776FBB241F0": "process",
+      "12000000-9652-CA02-0000-000000000000": "file"
+    },
+    "edges": [
+      [
+        "6CCFB5A3-9CB2-5689-BA97-7776FBB241F0",
+        "WRITE",
+        "12000000-9652-CA02-0000-000000000000",
+        1557946485052888622,
+        "6D150A89-6387-5FF9-A4EC-15A69A6FFDB1"
+      ],
+      [
+        "12000000-9652-CA02-0000-000000000000",
+        "EXECUTE",
+        "6CCFB5A3-9CB2-5689-BA97-7776FBB241F0",
+        1557946485070798534,
+        "0DD99030-914C-5DB9-A156-24BA59C249AC"
+      ]
+    ]
+  },
+  "splits": {
+    "report": {
+      "graphs": [
+        {
+          "path": "report-graphs-000.jsonl.gz",
+          "sha256": "adbf453586cec2b3bf1e8f51ea258158436f844ed3725ab88780412b38c05f4f",
+          "rows": 1001
+        }
+      ],
+      "pairs": [
+        {
+          "path": "report-pairs-000.jsonl.gz",
+          "sha256": "20dc7149404b16c3f975082c494ef00fdb0316f543f9dda00c5bd77557d4ce23",
+          "rows": 1000
+        }
+      ],
+      "positive": 1,
+      "count": 1000
+    }
+  },
+  "sources": [
+    "label5/theia86/malicious/ta1-theia-1-e5-official-2.bin.30.json"
+  ]
+}

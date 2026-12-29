@@ -1,0 +1,16 @@
+{
+  "scenario_id": "paper-014-atlas-word-hta-malware",
+  "dataset": "atlas",
+  "report_ref": "ATLAS Table 2, S-4 (PA)",
+  "nodes": {
+    "attachment": "file",
+    "document-reader": "process"
+  },
+  "edges": [
+    [
+      "attachment",
+      "READ",
+      "document-reader"
+    ]
+  ]
+}

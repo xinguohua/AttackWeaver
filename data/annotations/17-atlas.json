@@ -1,0 +1,16 @@
+{
+  "scenario_id": "paper-017-atlas-windows-journal-exploit",
+  "report_ref": "ATLAS Table 2, M-3 (PL)",
+  "node_ids": [
+    "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0",
+    "p-ee510e573780d4ec6e5916e33e3c190075f23efb7cd2406ded872dc77307de92"
+  ],
+  "event_ids": [
+    "M3-h1:38169",
+    "M3-h1:42739",
+    "M3-h1:44997",
+    "M3-h1:45024"
+  ],
+  "start": 1545350400000000000,
+  "end_exclusive": 1545436800000000000
+}

@@ -1,0 +1,16 @@
+{
+  "scenario_id": "paper-012-atlas-malvertising-flash-exploit",
+  "dataset": "atlas",
+  "report_ref": "ATLAS Table 2, S-2 (PL)",
+  "nodes": {
+    "browser": "process",
+    "linked-site": "socket"
+  },
+  "edges": [
+    [
+      "browser",
+      "CONNECT",
+      "linked-site"
+    ]
+  ]
+}

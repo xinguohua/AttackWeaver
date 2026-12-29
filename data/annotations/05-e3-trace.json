@@ -1,0 +1,13 @@
+{
+  "scenario_id": "paper-005-e3-trace-browser-extension-dropper",
+  "report_ref": "E3 \u00a73.15.2",
+  "node_ids": [
+    "59169A99-4C73-E5E0-1E25-DB232BA80F32",
+    "93E0C854-95A4-FE1B-245B-6E217A409764"
+  ],
+  "event_ids": [
+    "0320414A-E82F-97F0-9496-B4259661CFC6"
+  ],
+  "start": 1523637780000000000,
+  "end_exclusive": 1523638260000000000
+}

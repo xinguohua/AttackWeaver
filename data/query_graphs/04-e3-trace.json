@@ -1,0 +1,28 @@
+{
+  "scenario_id": "paper-004-e3-trace-firefox-backdoor-exploit",
+  "dataset": "e3-trace",
+  "report_ref": "E3 \u00a73.2",
+  "nodes": {
+    "executable": "file",
+    "firefox": "process",
+    "remote-service": "socket",
+    "web": "socket"
+  },
+  "edges": [
+    [
+      "firefox",
+      "CONNECT",
+      "remote-service"
+    ],
+    [
+      "firefox",
+      "CONNECT",
+      "web"
+    ],
+    [
+      "firefox",
+      "WRITE",
+      "executable"
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "dataset": "atlas",
+  "scenario_id": "paper-011-atlas-web-flash-exploit",
+  "query_graph_id": "e58d703ee19d43eed9874e3edf30baf9a9b1593e9c20ad1d83280a40c72223c5",
+  "seed": 2026,
+  "sampling": "Leiden communities and within-community BFS",
+  "limit": 1000,
+  "size": 20,
+  "annotation": {
+    "scenario_id": "paper-011-atlas-web-flash-exploit",
+    "report_ref": "ATLAS Table 2, S-1 (PL)",
+    "node_ids": [
+      "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0",
+      "p-1a8c07798af31c715857151203b6aad15572ec19fb4744d7ae166b527eba3d16"
+    ],
+    "event_ids": [
+      "S1-h1:32853",
+      "S1-h1:32913"
+    ],
+    "start": 1541376000000000000,
+    "end_exclusive": 1541462400000000000
+  },
+  "behavior": {
+    "nodes": {
+      "p-1a8c07798af31c715857151203b6aad15572ec19fb4744d7ae166b527eba3d16": "process",
+      "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0": "socket"
+    },
+    "edges": [
+      [
+        "p-1a8c07798af31c715857151203b6aad15572ec19fb4744d7ae166b527eba3d16",
+        "CONNECT",
+        "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0",
+        1541449286000000000,
+        "S1-h1:32913"
+      ]
+    ]
+  },
+  "splits": {
+    "report": {
+      "graphs": [
+        {
+          "path": "report-graphs-000.jsonl.gz",
+          "sha256": "b73e38462f6489a80aaf4bbe9ba82566d5b0dbe3094630abc6840e4870652a89",
+          "rows": 1001
+        }
+      ],
+      "pairs": [
+        {
+          "path": "report-pairs-000.jsonl.gz",
+          "sha256": "47ee8ceb19a550b1839983d6558302864b66c96f841e0b51d6fa9b3ca20d9a90",
+          "rows": 1000
+        }
+      ],
+      "positive": 2,
+      "count": 1000
+    }
+  }
+}

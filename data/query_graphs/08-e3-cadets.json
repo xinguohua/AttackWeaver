@@ -1,0 +1,22 @@
+{
+  "scenario_id": "paper-008-e3-cadets-nginx-backdoor-injection",
+  "dataset": "e3-cadets",
+  "report_ref": "E3 \u00a73.14",
+  "nodes": {
+    "nginx": "process",
+    "http-client": "socket",
+    "remote-service": "socket"
+  },
+  "edges": [
+    [
+      "nginx",
+      "CONNECT",
+      "remote-service"
+    ],
+    [
+      "http-client",
+      "ACCEPT",
+      "nginx"
+    ]
+  ]
+}

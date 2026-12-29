@@ -1,0 +1,58 @@
+{
+  "dataset": "atlas",
+  "scenario_id": "paper-016-atlas-adobe-spoofing-attack",
+  "query_graph_id": "e58d703ee19d43eed9874e3edf30baf9a9b1593e9c20ad1d83280a40c72223c5",
+  "seed": 2026,
+  "sampling": "Leiden communities and within-community BFS",
+  "limit": 1000,
+  "size": 20,
+  "annotation": {
+    "scenario_id": "paper-016-atlas-adobe-spoofing-attack",
+    "report_ref": "ATLAS Table 2, M-2 (PL)",
+    "node_ids": [
+      "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0",
+      "p-026f501b8085599a9fb774cc236bfaf1e63b2ed8cab2500edebd53255d869e74"
+    ],
+    "event_ids": [
+      "M2-h1:45286",
+      "M2-h1:45327"
+    ],
+    "start": 1545436800000000000,
+    "end_exclusive": 1545523200000000000
+  },
+  "behavior": {
+    "nodes": {
+      "p-026f501b8085599a9fb774cc236bfaf1e63b2ed8cab2500edebd53255d869e74": "process",
+      "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0": "socket"
+    },
+    "edges": [
+      [
+        "p-026f501b8085599a9fb774cc236bfaf1e63b2ed8cab2500edebd53255d869e74",
+        "CONNECT",
+        "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0",
+        1545470621000000000,
+        "M2-h1:45327"
+      ]
+    ]
+  },
+  "splits": {
+    "report": {
+      "graphs": [
+        {
+          "path": "report-graphs-000.jsonl.gz",
+          "sha256": "3c7932ebf6996683aacfc2cacf85a7b934ce5f42d407c791b31581e07fe9d2e9",
+          "rows": 1001
+        }
+      ],
+      "pairs": [
+        {
+          "path": "report-pairs-000.jsonl.gz",
+          "sha256": "319ef52c6323227d84a6f94047fecff188823c1375a668cf71cbfd91f2d9e647",
+          "rows": 1000
+        }
+      ],
+      "positive": 2,
+      "count": 1000
+    }
+  }
+}

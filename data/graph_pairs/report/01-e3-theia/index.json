@@ -1,0 +1,72 @@
+{
+  "dataset": "e3-theia",
+  "scenario_id": "paper-001-e3-theia-firefox-backdoor-exploit",
+  "query_graph_id": "f1c900d92558c9809282f33ce90280f21337be7173e0bd14715d266d555022dc",
+  "seed": 2026,
+  "sampling": "Leiden communities and within-community BFS",
+  "limit": 1000,
+  "size": 20,
+  "annotation": {
+    "scenario_id": "paper-001-e3-theia-firefox-backdoor-exploit",
+    "report_ref": "E3 \u00a73.3.4",
+    "node_ids": [
+      "0100D00F-5EC5-0600-0000-0000697C471C",
+      "80370C6E-7BAD-9299-4497-500000000040",
+      "C21F0F30-0000-0000-0000-000000000020",
+      "F71F9730-0000-0000-0000-000000000020"
+    ],
+    "event_ids": [
+      "EE12033C-E927-2415-7625-3F0000000010",
+      "AB9231DC-0828-2415-DEA1-400000000010"
+    ],
+    "start": 1523386380000000000,
+    "end_exclusive": 1523386680000000000
+  },
+  "behavior": {
+    "nodes": {
+      "C21F0F30-0000-0000-0000-000000000020": "process",
+      "80370C6E-7BAD-9299-4497-500000000040": "socket",
+      "F71F9730-0000-0000-0000-000000000020": "process",
+      "0100D00F-5EC5-0600-0000-0000697C471C": "file"
+    },
+    "edges": [
+      [
+        "C21F0F30-0000-0000-0000-000000000020",
+        "CONNECT",
+        "80370C6E-7BAD-9299-4497-500000000040",
+        1523386456645767918,
+        "EE12033C-E927-2415-7625-3F0000000010"
+      ],
+      [
+        "F71F9730-0000-0000-0000-000000000020",
+        "WRITE",
+        "0100D00F-5EC5-0600-0000-0000697C471C",
+        1523386592477156011,
+        "AB9231DC-0828-2415-DEA1-400000000010"
+      ]
+    ]
+  },
+  "splits": {
+    "report": {
+      "graphs": [
+        {
+          "path": "report-graphs-000.jsonl.gz",
+          "sha256": "18d08ec6852b85ac2395c12f636a7af476cbf6780076bf73a436f58b00bee258",
+          "rows": 1001
+        }
+      ],
+      "pairs": [
+        {
+          "path": "report-pairs-000.jsonl.gz",
+          "sha256": "8fe6dd701fba12efdbe953d9bacab26c03bbda1a2b0c190250c4f33ba46b1ee9",
+          "rows": 1000
+        }
+      ],
+      "positive": 1,
+      "count": 1000
+    }
+  },
+  "sources": [
+    "label/theia33/malicious/ta1-theia-e3-official-6r.bin.json"
+  ]
+}

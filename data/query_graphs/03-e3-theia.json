@@ -1,0 +1,22 @@
+{
+  "scenario_id": "paper-003-e3-theia-phishing-link-attack",
+  "dataset": "e3-theia",
+  "report_ref": "E3 \u00a74.6",
+  "nodes": {
+    "browser": "process",
+    "form-site": "socket",
+    "submission-site": "socket"
+  },
+  "edges": [
+    [
+      "browser",
+      "CONNECT",
+      "form-site"
+    ],
+    [
+      "browser",
+      "CONNECT",
+      "submission-site"
+    ]
+  ]
+}

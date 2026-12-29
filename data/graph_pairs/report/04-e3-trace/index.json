@@ -1,0 +1,84 @@
+{
+  "dataset": "e3-trace",
+  "scenario_id": "paper-004-e3-trace-firefox-backdoor-exploit",
+  "query_graph_id": "79aeec3f12381c8b24bf25dfbcf6fb76cc986e0346fc5eef8172345bcb0cc05e",
+  "seed": 2026,
+  "sampling": "Leiden communities and within-community BFS",
+  "limit": 1000,
+  "size": 20,
+  "annotation": {
+    "scenario_id": "paper-004-e3-trace-firefox-backdoor-exploit",
+    "report_ref": "E3 \u00a73.2.4",
+    "node_ids": [
+      "3F52049E-640E-892A-D9A2-4BD3FB239C35",
+      "5392E8E9-B18F-F8DB-1D36-B0C9ABA992FD",
+      "749F21D0-FA4E-9F68-3D23-1C26D5360C44",
+      "77628A05-FC72-F379-7F62-E56247B5EE83",
+      "93E878EC-F438-106E-7534-91539761732E",
+      "B0E6DFED-CDD0-92B7-017B-A6DAD83054A0"
+    ],
+    "event_ids": [
+      "8446AAAB-1F3C-CC38-E39F-EC52CBB0E0B1",
+      "9DBD878F-3E2D-55BE-E76B-D06D83556A4C",
+      "1864884A-BF76-E927-7B41-94C70A3F1AFF"
+    ],
+    "start": 1523371740000000000,
+    "end_exclusive": 1523372040000000000
+  },
+  "behavior": {
+    "nodes": {
+      "3F52049E-640E-892A-D9A2-4BD3FB239C35": "process",
+      "77628A05-FC72-F379-7F62-E56247B5EE83": "socket",
+      "749F21D0-FA4E-9F68-3D23-1C26D5360C44": "process",
+      "93E878EC-F438-106E-7534-91539761732E": "socket",
+      "B0E6DFED-CDD0-92B7-017B-A6DAD83054A0": "process",
+      "5392E8E9-B18F-F8DB-1D36-B0C9ABA992FD": "file"
+    },
+    "edges": [
+      [
+        "3F52049E-640E-892A-D9A2-4BD3FB239C35",
+        "CONNECT",
+        "77628A05-FC72-F379-7F62-E56247B5EE83",
+        1523371826040000000,
+        "8446AAAB-1F3C-CC38-E39F-EC52CBB0E0B1"
+      ],
+      [
+        "749F21D0-FA4E-9F68-3D23-1C26D5360C44",
+        "CONNECT",
+        "93E878EC-F438-106E-7534-91539761732E",
+        1523371826072000000,
+        "9DBD878F-3E2D-55BE-E76B-D06D83556A4C"
+      ],
+      [
+        "B0E6DFED-CDD0-92B7-017B-A6DAD83054A0",
+        "WRITE",
+        "5392E8E9-B18F-F8DB-1D36-B0C9ABA992FD",
+        1523371917837000000,
+        "1864884A-BF76-E927-7B41-94C70A3F1AFF"
+      ]
+    ]
+  },
+  "splits": {
+    "report": {
+      "graphs": [
+        {
+          "path": "report-graphs-000.jsonl.gz",
+          "sha256": "4b610fac1a40da2da854571a43ff8d50e5c049055ed81c7d09df1d566e179760",
+          "rows": 1001
+        }
+      ],
+      "pairs": [
+        {
+          "path": "report-pairs-000.jsonl.gz",
+          "sha256": "cfde97b36f908fbd0b3d9505653eb15e608f59115399dcd62f2ee4b481a26119",
+          "rows": 1000
+        }
+      ],
+      "positive": 1,
+      "count": 1000
+    }
+  },
+  "sources": [
+    "label/Trace3.2/malicious/ta1-trace-e3-official.bin.125.json"
+  ]
+}

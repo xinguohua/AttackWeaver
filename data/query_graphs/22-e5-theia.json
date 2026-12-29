@@ -1,0 +1,21 @@
+{
+  "scenario_id": "paper-022-e5-theia-binfmt-elevate",
+  "dataset": "e5-theia",
+  "report_ref": "E5 \u00a78.6.5 (14:54 EDT)",
+  "nodes": {
+    "executable": "file",
+    "firefox": "process"
+  },
+  "edges": [
+    [
+      "firefox",
+      "WRITE",
+      "executable"
+    ],
+    [
+      "executable",
+      "EXECUTE",
+      "firefox"
+    ]
+  ]
+}

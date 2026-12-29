@@ -1,0 +1,14 @@
+{
+  "scenario_id": "paper-015-atlas-sogu-backdoor-attack",
+  "report_ref": "ATLAS Table 2, M-1 (PL)",
+  "node_ids": [
+    "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0",
+    "p-50a5d9d26421847e1292739e28f6cf2a2c6f9c94cb22084f9766f68d5ac22e8a"
+  ],
+  "event_ids": [
+    "M1-h1:31114",
+    "M1-h1:31132"
+  ],
+  "start": 1545350400000000000,
+  "end_exclusive": 1545436800000000000
+}

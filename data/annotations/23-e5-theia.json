@@ -1,0 +1,13 @@
+{
+  "scenario_id": "paper-023-e5-theia-firefox-drakon-apt-binfmt",
+  "report_ref": "E5 \u00a78.6.5",
+  "node_ids": [
+    "0100D00F-3437-3C00-0000-00004B61DC5C",
+    "84053D48-9767-59AE-A797-BAC5E4ED3368"
+  ],
+  "event_ids": [
+    "271F6436-69E7-5D6B-8B21-AFF938D299B7"
+  ],
+  "start": 1557946680000000000,
+  "end_exclusive": 1557946860000000000
+}

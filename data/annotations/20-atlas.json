@@ -1,0 +1,15 @@
+{
+  "scenario_id": "paper-020-atlas-equation-editor-exploit",
+  "report_ref": "ATLAS Table 2, M-6 (PA)",
+  "node_ids": [
+    "8b0475c90c1742922450af8b1fa117f7f1823317630e2096276b9f070baec0d7",
+    "p-cc8c0db2661a6b983efae6df7b12e2e1c52d4fa5827970330e007020eb6beec2"
+  ],
+  "event_ids": [
+    "M6-h1:41650",
+    "M6-h1:42443",
+    "M6-h1:42446"
+  ],
+  "start": 1545350400000000000,
+  "end_exclusive": 1545436800000000000
+}

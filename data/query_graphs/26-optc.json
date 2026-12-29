@@ -1,0 +1,22 @@
+{
+  "scenario_id": "paper-026-optc-plain-powershell-empire",
+  "dataset": "optc",
+  "report_ref": "OpTC Day 1, h201",
+  "nodes": {
+    "batch-file": "file",
+    "firefox": "process",
+    "download-site": "socket"
+  },
+  "edges": [
+    [
+      "firefox",
+      "CONNECT",
+      "download-site"
+    ],
+    [
+      "firefox",
+      "WRITE",
+      "batch-file"
+    ]
+  ]
+}

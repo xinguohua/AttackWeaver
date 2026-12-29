@@ -1,0 +1,16 @@
+{
+  "scenario_id": "paper-002-e3-theia-browser-extension-dropper",
+  "dataset": "e3-theia",
+  "report_ref": "E3 \u00a73.11",
+  "nodes": {
+    "executable": "file",
+    "browser-extension": "process"
+  },
+  "edges": [
+    [
+      "browser-extension",
+      "WRITE",
+      "executable"
+    ]
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "dataset": "optc",
+  "scenario_id": "paper-026-optc-plain-powershell-empire",
+  "query_graph_id": "aaba7377b5dce86fa4b7c54a010b427f11b7dc6c5ff830c01495733b3e736900",
+  "seed": 2026,
+  "sampling": "Leiden communities, one-hop induced neighborhoods and within-community BFS",
+  "limit": 1000,
+  "size": 20,
+  "annotation": {
+    "scenario_id": "paper-026-optc-plain-powershell-empire",
+    "report_ref": "OpTC Day 1, h201, 11:23:29",
+    "node_ids": [
+      "71aee141-c46a-4140-9d21-31469f5a7f19",
+      "a5cb4219-8dd8-49ef-bbcb-1e164db3cc22",
+      "dff7bc51-f576-4b7a-b822-0d6a323d6572",
+      "ed20a865-a152-41d7-9271-48fd282332a9"
+    ],
+    "event_ids": [
+      "e6f109fd-a386-4068-9cd9-93c8f18d4ae7",
+      "05d1e24a-0657-405e-89b2-177f9344a3f1",
+      "7495bfe7-4803-4d75-987c-09dc23646d60"
+    ],
+    "start": 1569252209000000000,
+    "end_exclusive": 1569252259000000000
+  },
+  "behavior": {
+    "nodes": {
+      "a5cb4219-8dd8-49ef-bbcb-1e164db3cc22": "process",
+      "ed20a865-a152-41d7-9271-48fd282332a9": "socket",
+      "71aee141-c46a-4140-9d21-31469f5a7f19": "socket",
+      "dff7bc51-f576-4b7a-b822-0d6a323d6572": "file"
+    },
+    "edges": [
+      [
+        "a5cb4219-8dd8-49ef-bbcb-1e164db3cc22",
+        "START",
+        "ed20a865-a152-41d7-9271-48fd282332a9",
+        1569252212399000000,
+        "e6f109fd-a386-4068-9cd9-93c8f18d4ae7"
+      ],
+      [
+        "a5cb4219-8dd8-49ef-bbcb-1e164db3cc22",
+        "START",
+        "71aee141-c46a-4140-9d21-31469f5a7f19",
+        1569252221139000000,
+        "05d1e24a-0657-405e-89b2-177f9344a3f1"
+      ],
+      [
+        "a5cb4219-8dd8-49ef-bbcb-1e164db3cc22",
+        "CREATE",
+        "dff7bc51-f576-4b7a-b822-0d6a323d6572",
+        1569252223956000000,
+        "7495bfe7-4803-4d75-987c-09dc23646d60"
+      ]
+    ]
+  },
+  "splits": {
+    "report": {
+      "graphs": [
+        {
+          "path": "report-graphs-000.jsonl.gz",
+          "sha256": "3ef32298e183e28d6634405526886511de7c0a71d18c5d8aa069b1c3ae0e33a7",
+          "rows": 1001
+        }
+      ],
+      "pairs": [
+        {
+          "path": "report-pairs-000.jsonl.gz",
+          "sha256": "ed02d12a38371de4835052f6002c6cea31a2016964922dad8f83deb850a86fef",
+          "rows": 1000
+        }
+      ],
+      "positive": 1,
+      "count": 1000
+    }
+  },
+  "sources": [
+    "https://huggingface.co/datasets/equalNull/testing-optc-sep23/resolve/4491201fa95adb3ec12f6ee84c5a6c0f9688e792/data_flush/AIA-201-225.ecar-2019-09-23-sysclient0201.parquet"
+  ]
+}

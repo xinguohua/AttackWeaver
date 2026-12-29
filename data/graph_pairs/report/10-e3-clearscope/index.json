@@ -1,0 +1,70 @@
+{
+  "dataset": "e3-clearscope",
+  "scenario_id": "paper-010-e3-clearscope-phishing-link-theft",
+  "query_graph_id": "6fcc6ae41444900babb794db8a9bedd84c1eacb74047abc9556dc2f0f8e5f92a",
+  "seed": 2026,
+  "sampling": "Leiden communities and within-community BFS",
+  "limit": 1000,
+  "size": 20,
+  "annotation": {
+    "scenario_id": "paper-010-e3-clearscope-phishing-link-theft",
+    "report_ref": "E3 \u00a74.2.5.2",
+    "node_ids": [
+      "00000000-0000-0000-0000-000000176062",
+      "00000000-0000-0000-0000-0000001875BF",
+      "00000000-0000-0000-0000-000000187657"
+    ],
+    "event_ids": [
+      "A0A7E878-8C33-75BB-25A5-DD4F7D76EE51",
+      "45F76587-22B6-54DC-9217-E6A8D91C45BD"
+    ],
+    "start": 1523041500000000000,
+    "end_exclusive": 1523042280000000000
+  },
+  "behavior": {
+    "nodes": {
+      "00000000-0000-0000-0000-000000176062": "process",
+      "00000000-0000-0000-0000-0000001875BF": "socket",
+      "00000000-0000-0000-0000-000000187657": "socket"
+    },
+    "edges": [
+      [
+        "00000000-0000-0000-0000-000000176062",
+        "CONNECT",
+        "00000000-0000-0000-0000-0000001875BF",
+        1523041618719000000,
+        "A0A7E878-8C33-75BB-25A5-DD4F7D76EE51"
+      ],
+      [
+        "00000000-0000-0000-0000-000000176062",
+        "CONNECT",
+        "00000000-0000-0000-0000-000000187657",
+        1523041941506000000,
+        "45F76587-22B6-54DC-9217-E6A8D91C45BD"
+      ]
+    ]
+  },
+  "splits": {
+    "report": {
+      "graphs": [
+        {
+          "path": "report-graphs-000.jsonl.gz",
+          "sha256": "c596082b110f5cd9f0fd481cb0baaa5c40f992f6d3567decd192d49f5bed5daf",
+          "rows": 1001
+        }
+      ],
+      "pairs": [
+        {
+          "path": "report-pairs-000.jsonl.gz",
+          "sha256": "9fd2899437cd85bd907e7acacbbca5704f8cc15df4b721efbc7eb16b742c65b1",
+          "rows": 1000
+        }
+      ],
+      "positive": 13,
+      "count": 1000
+    }
+  },
+  "sources": [
+    "label/ClearScope4.2/malicious/ta1-clearscope-e3-official-1.bin.10.json"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "dataset": "e5-cadets",
+  "scenario_id": "paper-024-e5-cadets-nginx-drakon-apt-1",
+  "query_graph_id": "0d31dd3f2cbef4a6563f685e9786c865fa8cfa87b0153d2a43cade07c93b3456",
+  "seed": 2026,
+  "sampling": "Leiden communities and within-community BFS",
+  "limit": 1000,
+  "size": 20,
+  "annotation": {
+    "scenario_id": "paper-024-e5-cadets-nginx-drakon-apt-1",
+    "report_ref": "E5 \u00a79.3.3.4",
+    "node_ids": [
+      "B3BE35BB-7042-11E9-A28B-D4AE52C1DBD3",
+      "CED86807-77E2-11E9-A28B-D4AE52C1DBD3",
+      "CF231661-77E2-11E9-A28B-D4AE52C1DBD3"
+    ],
+    "event_ids": [
+      "35B29B11-A84E-4484-A083-0CD5F7D75D46:2",
+      "E85E23C5-F274-4C06-B537-1DCCF230B44A"
+    ],
+    "start": 1558015080000000000,
+    "end_exclusive": 1558015260000000000
+  },
+  "behavior": {
+    "nodes": {
+      "B3BE35BB-7042-11E9-A28B-D4AE52C1DBD3": "process",
+      "CED86807-77E2-11E9-A28B-D4AE52C1DBD3": "socket",
+      "CF231661-77E2-11E9-A28B-D4AE52C1DBD3": "socket"
+    },
+    "edges": [
+      [
+        "CED86807-77E2-11E9-A28B-D4AE52C1DBD3",
+        "ACCEPT",
+        "B3BE35BB-7042-11E9-A28B-D4AE52C1DBD3",
+        1558015162810910117,
+        "35B29B11-A84E-4484-A083-0CD5F7D75D46:2"
+      ],
+      [
+        "B3BE35BB-7042-11E9-A28B-D4AE52C1DBD3",
+        "CONNECT",
+        "CF231661-77E2-11E9-A28B-D4AE52C1DBD3",
+        1558015163300979475,
+        "E85E23C5-F274-4C06-B537-1DCCF230B44A"
+      ]
+    ]
+  },
+  "splits": {
+    "report": {
+      "graphs": [
+        {
+          "path": "report-graphs-000.jsonl.gz",
+          "sha256": "f73db19d9dc0398c06bf89b7ebd1e993428b0e588f82dc225561331653170f5f",
+          "rows": 1001
+        }
+      ],
+      "pairs": [
+        {
+          "path": "report-pairs-000.jsonl.gz",
+          "sha256": "6cf6ebe04da2b00d023bb6ae13efd4619a17fd98cd545d5e3373403aae07078b",
+          "rows": 1000
+        }
+      ],
+      "positive": 1,
+      "count": 1000
+    }
+  },
+  "sources": [
+    "label5/cadets93/malicious/ta1-cadets-1-e5-official-2.bin.100.json",
+    "label5/cadets93/malicious/ta1-cadets-1-e5-official-2.bin.100.json.1"
+  ]
+}

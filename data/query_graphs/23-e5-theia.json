@@ -1,0 +1,16 @@
+{
+  "scenario_id": "paper-023-e5-theia-firefox-drakon-apt-binfmt",
+  "dataset": "e5-theia",
+  "report_ref": "E5 \u00a78.6.5",
+  "nodes": {
+    "sshd": "process",
+    "sshdlog": "file"
+  },
+  "edges": [
+    [
+      "sshd",
+      "OPEN",
+      "sshdlog"
+    ]
+  ]
+}

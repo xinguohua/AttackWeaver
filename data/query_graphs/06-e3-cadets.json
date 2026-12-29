@@ -1,0 +1,16 @@
+{
+  "scenario_id": "paper-006-e3-cadets-nginx-backdoor-exploit",
+  "dataset": "e3-cadets",
+  "report_ref": "E3 \u00a73.1",
+  "nodes": {
+    "nginx": "process",
+    "remote-service": "socket"
+  },
+  "edges": [
+    [
+      "nginx",
+      "CONNECT",
+      "remote-service"
+    ]
+  ]
+}

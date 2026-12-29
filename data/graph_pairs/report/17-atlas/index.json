@@ -1,0 +1,60 @@
+{
+  "dataset": "atlas",
+  "scenario_id": "paper-017-atlas-windows-journal-exploit",
+  "query_graph_id": "e58d703ee19d43eed9874e3edf30baf9a9b1593e9c20ad1d83280a40c72223c5",
+  "seed": 2026,
+  "sampling": "Leiden communities and within-community BFS",
+  "limit": 1000,
+  "size": 20,
+  "annotation": {
+    "scenario_id": "paper-017-atlas-windows-journal-exploit",
+    "report_ref": "ATLAS Table 2, M-3 (PL)",
+    "node_ids": [
+      "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0",
+      "p-ee510e573780d4ec6e5916e33e3c190075f23efb7cd2406ded872dc77307de92"
+    ],
+    "event_ids": [
+      "M3-h1:38169",
+      "M3-h1:42739",
+      "M3-h1:44997",
+      "M3-h1:45024"
+    ],
+    "start": 1545350400000000000,
+    "end_exclusive": 1545436800000000000
+  },
+  "behavior": {
+    "nodes": {
+      "p-ee510e573780d4ec6e5916e33e3c190075f23efb7cd2406ded872dc77307de92": "process",
+      "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0": "socket"
+    },
+    "edges": [
+      [
+        "p-ee510e573780d4ec6e5916e33e3c190075f23efb7cd2406ded872dc77307de92",
+        "CONNECT",
+        "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0",
+        1545417951000000000,
+        "M3-h1:45024"
+      ]
+    ]
+  },
+  "splits": {
+    "report": {
+      "graphs": [
+        {
+          "path": "report-graphs-000.jsonl.gz",
+          "sha256": "908a82442baac53586d56918680e2085f22ed2d9863d478b757d5bb39380c52b",
+          "rows": 1001
+        }
+      ],
+      "pairs": [
+        {
+          "path": "report-pairs-000.jsonl.gz",
+          "sha256": "cf0aa5ef75a90cabe2f44a3d2aab953c6f52987081499206c7805e0694c592b4",
+          "rows": 1000
+        }
+      ],
+      "positive": 5,
+      "count": 1000
+    }
+  }
+}

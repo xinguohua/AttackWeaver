@@ -1,0 +1,13 @@
+{
+  "scenario_id": "paper-019-atlas-rtf-delivery-attack",
+  "report_ref": "ATLAS Table 2, M-5 (PL)",
+  "node_ids": [
+    "9b92a0bfa5dec3d99c6b0133cc0fa69f26fb3017839797994ff27c98d1636c0c",
+    "p-10d586df6e1d65b2c30c4f771eea8fc013455884306d412f819f0970c8f683ed"
+  ],
+  "event_ids": [
+    "M5-h1:47787"
+  ],
+  "start": 1544832000000000000,
+  "end_exclusive": 1544918400000000000
+}

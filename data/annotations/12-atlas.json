@@ -1,0 +1,14 @@
+{
+  "scenario_id": "paper-012-atlas-malvertising-flash-exploit",
+  "report_ref": "ATLAS Table 2, S-2 (PL)",
+  "node_ids": [
+    "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0",
+    "p-5b2e72ab896742ed4adff546b037ef3f96b78eef7d878f685e936227d24a4382"
+  ],
+  "event_ids": [
+    "S2-h1:379949",
+    "S2-h1:379958"
+  ],
+  "start": 1536857434000000000,
+  "end_exclusive": 1537056000000000000
+}

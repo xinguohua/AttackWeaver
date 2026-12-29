@@ -1,0 +1,17 @@
+{
+  "scenario_id": "paper-026-optc-plain-powershell-empire",
+  "report_ref": "OpTC Day 1, h201, 11:23:29",
+  "node_ids": [
+    "71aee141-c46a-4140-9d21-31469f5a7f19",
+    "a5cb4219-8dd8-49ef-bbcb-1e164db3cc22",
+    "dff7bc51-f576-4b7a-b822-0d6a323d6572",
+    "ed20a865-a152-41d7-9271-48fd282332a9"
+  ],
+  "event_ids": [
+    "e6f109fd-a386-4068-9cd9-93c8f18d4ae7",
+    "05d1e24a-0657-405e-89b2-177f9344a3f1",
+    "7495bfe7-4803-4d75-987c-09dc23646d60"
+  ],
+  "start": 1569252209000000000,
+  "end_exclusive": 1569252259000000000
+}

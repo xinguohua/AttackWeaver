@@ -1,0 +1,16 @@
+{
+  "scenario_id": "paper-022-e5-theia-binfmt-elevate",
+  "report_ref": "E5 \u00a78.6.5 (14:54 EDT)",
+  "activity": "malicious",
+  "file_name": "/run/shm/lc",
+  "node_ids": [
+    "12000000-9652-CA02-0000-000000000000",
+    "6CCFB5A3-9CB2-5689-BA97-7776FBB241F0"
+  ],
+  "event_ids": [
+    "6D150A89-6387-5FF9-A4EC-15A69A6FFDB1",
+    "0DD99030-914C-5DB9-A156-24BA59C249AC"
+  ],
+  "start": 1557946260000000000,
+  "end_exclusive": 1557946500000000000
+}

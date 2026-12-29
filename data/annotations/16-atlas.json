@@ -1,0 +1,14 @@
+{
+  "scenario_id": "paper-016-atlas-adobe-spoofing-attack",
+  "report_ref": "ATLAS Table 2, M-2 (PL)",
+  "node_ids": [
+    "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0",
+    "p-026f501b8085599a9fb774cc236bfaf1e63b2ed8cab2500edebd53255d869e74"
+  ],
+  "event_ids": [
+    "M2-h1:45286",
+    "M2-h1:45327"
+  ],
+  "start": 1545436800000000000,
+  "end_exclusive": 1545523200000000000
+}

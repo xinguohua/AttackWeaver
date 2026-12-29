@@ -1,0 +1,15 @@
+{
+  "scenario_id": "paper-013-atlas-office-exploit-spam",
+  "report_ref": "ATLAS Table 2, S-3 (PA)",
+  "node_ids": [
+    "8b0475c90c1742922450af8b1fa117f7f1823317630e2096276b9f070baec0d7",
+    "p-b139a9bf44cc9dcb1c1fdfd06d485429e0a779b6e0196c7bb2856bb44c245872"
+  ],
+  "event_ids": [
+    "S3-h1:37201",
+    "S3-h1:37868",
+    "S3-h1:37871"
+  ],
+  "start": 1543622400000000000,
+  "end_exclusive": 1543708800000000000
+}

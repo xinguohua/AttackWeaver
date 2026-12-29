@@ -1,0 +1,60 @@
+{
+  "dataset": "e5-theia",
+  "scenario_id": "paper-023-e5-theia-firefox-drakon-apt-binfmt",
+  "query_graph_id": "c2a9d3d6e206a480f49c9933fd358714587ad842b1a341f327599f28bec85c4f",
+  "seed": 2026,
+  "sampling": "Leiden communities and within-community BFS",
+  "limit": 1000,
+  "size": 20,
+  "annotation": {
+    "scenario_id": "paper-023-e5-theia-firefox-drakon-apt-binfmt",
+    "report_ref": "E5 \u00a78.6.5",
+    "node_ids": [
+      "0100D00F-3437-3C00-0000-00004B61DC5C",
+      "84053D48-9767-59AE-A797-BAC5E4ED3368"
+    ],
+    "event_ids": [
+      "271F6436-69E7-5D6B-8B21-AFF938D299B7"
+    ],
+    "start": 1557946680000000000,
+    "end_exclusive": 1557946860000000000
+  },
+  "behavior": {
+    "nodes": {
+      "84053D48-9767-59AE-A797-BAC5E4ED3368": "process",
+      "0100D00F-3437-3C00-0000-00004B61DC5C": "file"
+    },
+    "edges": [
+      [
+        "84053D48-9767-59AE-A797-BAC5E4ED3368",
+        "OPEN",
+        "0100D00F-3437-3C00-0000-00004B61DC5C",
+        1557946699571502038,
+        "271F6436-69E7-5D6B-8B21-AFF938D299B7"
+      ]
+    ]
+  },
+  "splits": {
+    "report": {
+      "graphs": [
+        {
+          "path": "report-graphs-000.jsonl.gz",
+          "sha256": "5c59853099af779e917e69b567d69b1c269a4f15373a5453dda43a92070f19e5",
+          "rows": 1001
+        }
+      ],
+      "pairs": [
+        {
+          "path": "report-pairs-000.jsonl.gz",
+          "sha256": "50b2b58c9062dc53baf9874cdfb7ec33fc70f941a9ae12ea58d576ecd772f651",
+          "rows": 1000
+        }
+      ],
+      "positive": 1,
+      "count": 1000
+    }
+  },
+  "sources": [
+    "label5/theia86/malicious/ta1-theia-1-e5-official-2.bin.30.json"
+  ]
+}

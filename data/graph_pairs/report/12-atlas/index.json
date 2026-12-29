@@ -1,0 +1,58 @@
+{
+  "dataset": "atlas",
+  "scenario_id": "paper-012-atlas-malvertising-flash-exploit",
+  "query_graph_id": "e58d703ee19d43eed9874e3edf30baf9a9b1593e9c20ad1d83280a40c72223c5",
+  "seed": 2026,
+  "sampling": "Leiden communities, one-hop induced neighborhoods and within-community BFS",
+  "limit": 1000,
+  "size": 20,
+  "annotation": {
+    "scenario_id": "paper-012-atlas-malvertising-flash-exploit",
+    "report_ref": "ATLAS Table 2, S-2 (PL)",
+    "node_ids": [
+      "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0",
+      "p-5b2e72ab896742ed4adff546b037ef3f96b78eef7d878f685e936227d24a4382"
+    ],
+    "event_ids": [
+      "S2-h1:379949",
+      "S2-h1:379958"
+    ],
+    "start": 1536857434000000000,
+    "end_exclusive": 1537056000000000000
+  },
+  "behavior": {
+    "nodes": {
+      "p-5b2e72ab896742ed4adff546b037ef3f96b78eef7d878f685e936227d24a4382": "process",
+      "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0": "socket"
+    },
+    "edges": [
+      [
+        "p-5b2e72ab896742ed4adff546b037ef3f96b78eef7d878f685e936227d24a4382",
+        "CONNECT",
+        "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0",
+        1536857495000000000,
+        "S2-h1:379958"
+      ]
+    ]
+  },
+  "splits": {
+    "report": {
+      "graphs": [
+        {
+          "path": "report-graphs-000.jsonl.gz",
+          "sha256": "c84f647332d6e9f502370f0c97395632d93800729544a8e923efb8b8855a80fd",
+          "rows": 1001
+        }
+      ],
+      "pairs": [
+        {
+          "path": "report-pairs-000.jsonl.gz",
+          "sha256": "a6ff18eb48cfa0b9d0b810474dcf5f6ae00fc2b23216ac3924ed3815e40f6e04",
+          "rows": 1000
+        }
+      ],
+      "positive": 2,
+      "count": 1000
+    }
+  }
+}

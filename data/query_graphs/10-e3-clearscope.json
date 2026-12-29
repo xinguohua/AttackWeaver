@@ -1,0 +1,22 @@
+{
+  "scenario_id": "paper-010-e3-clearscope-phishing-link-theft",
+  "dataset": "e3-clearscope",
+  "report_ref": "E3 \u00a74.2",
+  "nodes": {
+    "browser": "process",
+    "form-site": "socket",
+    "submission-site": "socket"
+  },
+  "edges": [
+    [
+      "browser",
+      "CONNECT",
+      "form-site"
+    ],
+    [
+      "browser",
+      "CONNECT",
+      "submission-site"
+    ]
+  ]
+}

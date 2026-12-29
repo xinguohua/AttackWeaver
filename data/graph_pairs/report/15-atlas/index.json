@@ -1,0 +1,58 @@
+{
+  "dataset": "atlas",
+  "scenario_id": "paper-015-atlas-sogu-backdoor-attack",
+  "query_graph_id": "e58d703ee19d43eed9874e3edf30baf9a9b1593e9c20ad1d83280a40c72223c5",
+  "seed": 2026,
+  "sampling": "Leiden communities and within-community BFS",
+  "limit": 1000,
+  "size": 20,
+  "annotation": {
+    "scenario_id": "paper-015-atlas-sogu-backdoor-attack",
+    "report_ref": "ATLAS Table 2, M-1 (PL)",
+    "node_ids": [
+      "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0",
+      "p-50a5d9d26421847e1292739e28f6cf2a2c6f9c94cb22084f9766f68d5ac22e8a"
+    ],
+    "event_ids": [
+      "M1-h1:31114",
+      "M1-h1:31132"
+    ],
+    "start": 1545350400000000000,
+    "end_exclusive": 1545436800000000000
+  },
+  "behavior": {
+    "nodes": {
+      "p-50a5d9d26421847e1292739e28f6cf2a2c6f9c94cb22084f9766f68d5ac22e8a": "process",
+      "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0": "socket"
+    },
+    "edges": [
+      [
+        "p-50a5d9d26421847e1292739e28f6cf2a2c6f9c94cb22084f9766f68d5ac22e8a",
+        "CONNECT",
+        "c4a2acbbe297ab30f924e3543ae59cc56c05a4b89144df21f21b53b76bebc1b0",
+        1545410042000000000,
+        "M1-h1:31132"
+      ]
+    ]
+  },
+  "splits": {
+    "report": {
+      "graphs": [
+        {
+          "path": "report-graphs-000.jsonl.gz",
+          "sha256": "b2c07921a2fe357d062f65f421cf7181b7a02f5d73e0ea3816664f57971d557c",
+          "rows": 1001
+        }
+      ],
+      "pairs": [
+        {
+          "path": "report-pairs-000.jsonl.gz",
+          "sha256": "29e77b3ce5047e1289cdf0ea0449ba8ef5a6cf7da2536bac59a7e1f09aa573cd",
+          "rows": 1000
+        }
+      ],
+      "positive": 2,
+      "count": 1000
+    }
+  }
+}

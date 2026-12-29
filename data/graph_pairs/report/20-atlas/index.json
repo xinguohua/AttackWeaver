@@ -1,0 +1,59 @@
+{
+  "dataset": "atlas",
+  "scenario_id": "paper-020-atlas-equation-editor-exploit",
+  "query_graph_id": "38fea8076cb4be33285e3902a85f83d973293fd4a9637f4e81189d839a89e239",
+  "seed": 2026,
+  "sampling": "Leiden communities and within-community BFS",
+  "limit": 1000,
+  "size": 20,
+  "annotation": {
+    "scenario_id": "paper-020-atlas-equation-editor-exploit",
+    "report_ref": "ATLAS Table 2, M-6 (PA)",
+    "node_ids": [
+      "8b0475c90c1742922450af8b1fa117f7f1823317630e2096276b9f070baec0d7",
+      "p-cc8c0db2661a6b983efae6df7b12e2e1c52d4fa5827970330e007020eb6beec2"
+    ],
+    "event_ids": [
+      "M6-h1:41650",
+      "M6-h1:42443",
+      "M6-h1:42446"
+    ],
+    "start": 1545350400000000000,
+    "end_exclusive": 1545436800000000000
+  },
+  "behavior": {
+    "nodes": {
+      "p-cc8c0db2661a6b983efae6df7b12e2e1c52d4fa5827970330e007020eb6beec2": "process",
+      "8b0475c90c1742922450af8b1fa117f7f1823317630e2096276b9f070baec0d7": "file"
+    },
+    "edges": [
+      [
+        "8b0475c90c1742922450af8b1fa117f7f1823317630e2096276b9f070baec0d7",
+        "READ",
+        "p-cc8c0db2661a6b983efae6df7b12e2e1c52d4fa5827970330e007020eb6beec2",
+        1545423031000000000,
+        "M6-h1:42446"
+      ]
+    ]
+  },
+  "splits": {
+    "report": {
+      "graphs": [
+        {
+          "path": "report-graphs-000.jsonl.gz",
+          "sha256": "29c98fd9cd3c17a038cfb2f0d5146424cfd6f3439955f070e0f5fe3bf421d847",
+          "rows": 1001
+        }
+      ],
+      "pairs": [
+        {
+          "path": "report-pairs-000.jsonl.gz",
+          "sha256": "8fd3c651bdb5e093f26c7093f477c32efdadd04665618e0fef4530387c61a5ca",
+          "rows": 1000
+        }
+      ],
+      "positive": 3,
+      "count": 1000
+    }
+  }
+}
